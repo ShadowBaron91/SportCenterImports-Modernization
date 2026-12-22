@@ -57,17 +57,14 @@ Also fixed vs. current site: consistent **“Sport Center Imports”** naming (c
 Import/Imports), mobile sticky Call/Text/Schedule/Inventory bar that doesn't cover content,
 accessible labels/focus states/alt text, and no vendor “Dealer Car Search Login” in the footer.
 
-## ⚠️ Known data gaps in this snapshot
+## Data snapshot notes
 
-Inventory in `js/data.js` is a **partial snapshot: 9 of the 26 listings** verified from the current
-site on Dec 22, 2026 (2003 Acura TL through 2023 Escalade / 2025 Genesis GV80, plus the G3 pontoon
-and two RVs), with real prices/mileage where published. The remaining ~17 listings (including 4 of
-the 5 Tahoes) and **vehicle photo URLs** could not be extracted in this pass — the current site
-blocks automated fetching (HTTP 403), so cards show a tasteful placeholder and link to the original
-listing. One live-browser DOM extraction pass of the inventory page (title / price / mileage /
-stock / photo `src`) completes `js/data.js` — no code changes needed, it's pure data.
-Specs that weren't published are shown as “Ask us” rather than invented. Blog posts are original
-POC samples. Staff page lists Ben Mayfield, Owner (no email published).
+Inventory in `js/data.js` is a complete snapshot of the **26 listings** on the current site on
+Dec 22, 2026 — real titles, prices, mileage (where published; blank for the two RVs) and photos,
+each linking back to its original listing for full photo sets/CARFAX. Specs that weren't published
+are shown as “Ask us” rather than invented; full specs are included for the Escalade, Genesis GV80
+and 2025 F-150. Blog posts are original POC samples. Staff page lists Ben Mayfield, Owner
+(no email published). YouTube link omitted — the channel ID on the current site needs verifying.
 
 ## What production needs next
 
